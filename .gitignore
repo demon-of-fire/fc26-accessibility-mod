@@ -1,0 +1,10 @@
+*.exe
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+_internal/
+.claude/
+*.bmp
+*.png
